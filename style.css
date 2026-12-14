@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;background:#F2ECDE;color:#2b2722;font:18px/1.65 "Cormorant Garamond",Georgia,serif}
+header{border-bottom:1px solid #d9cfbd;background:#F6F1E6}header .in,main,footer .in{max-width:820px;margin:0 auto;padding:0 22px}
+header .in{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+header img{width:56px;height:56px;border-radius:50%}header .name{font-size:24px;font-weight:600;color:#2b2722;text-decoration:none;margin-right:auto}
+nav a{color:#4a4238;text-decoration:none;margin-left:16px;font-size:17px}nav a:hover,nav a.on{text-decoration:underline}
+main{padding-top:30px;padding-bottom:40px}h1{font-weight:500;font-size:38px;margin:.2em 0 .4em}h2,h3{font-weight:600}a{color:#3b3329}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.hero img{width:200px;height:200px;border-radius:50%}
+.tag{font-size:26px;font-style:italic;margin:.2em 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+.card{background:#F8F4EB;border:1px solid #ddd2bf;border-radius:10px;padding:16px 18px}.card h3{margin:.1em 0 .3em}
+.note{font-size:15px;color:#5a5046;border-top:1px solid #d9cfbd;padding-top:12px;margin-top:26px}
+footer{border-top:1px solid #d9cfbd;background:#F6F1E6;font-size:15px;color:#5a5046}footer .in{padding-top:16px;padding-bottom:20px}footer a{color:#4a4238;margin-right:14px}
